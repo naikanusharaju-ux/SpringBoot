@@ -69,3 +69,12 @@ Base URL: `http://localhost:8080/api/v1/products`
 - Bootstrap is loaded from its public CDN, so the browser needs an internet connection for Bootstrap styling.
 - The low-stock threshold in the demo UI is quantity below 5.
 - If MySQL uses a different port, update the JDBC URL in `application.properties`.
+
+<img width="1158" height="902" alt="Screenshot 2026-12-01 094704" src="https://github.com/user-attachments/assets/9ad95a01-e425-4969-b881-3b72b4725d3a" />
+
+<img width="1157" height="916" alt="Screenshot 2026-12-01 095209" src="https://github.com/user-attachments/assets/2285d337-2aea-4050-9a94-6b0fbce3c350" />
+
+<img width="1186" height="913" alt="Screenshot 2026-12-01 095237" src="https://github.com/user-attachments/assets/10bdfd28-0f1b-4ae3-bd60-6a015b6323be" />
+
+
+
